@@ -3,15 +3,15 @@ import Link from "next/link";
 import Script from "next/script";
 import { Metadata } from "next";
 import DownloadButton from "@/components/DownloadButton";
-import { APP, ROUTES, SITE_NAME, SITE_URL, BLOG_POSTS } from "@/lib/site";
+import { APP, ROUTES, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: { absolute: "Y999 APK Download Pakistan – JazzCash Game App" },
+  title: { absolute: "Y999 Game Pakistan | Free Download Official APK" },
   description:
     "Download Y999 APK for Android in Pakistan. Play slots, Teen Patti, cards & live games. Deposit and withdraw with JazzCash & EasyPaisa.",
   alternates: { canonical: SITE_URL },
   openGraph: {
-    title: "Y999 APK Download Pakistan – JazzCash Game App",
+    title: "Y999 Game Pakistan | Free Download Official APK",
     description:
       "Y999 multi-game APK for Pakistan with JazzCash and EasyPaisa cashouts.",
     url: SITE_URL,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Y999 APK Download Pakistan – JazzCash Game App",
+    title: "Y999 Game Pakistan | Free Download Official APK",
     description: "Download Y999 APK — slots, cards, Teen Patti, JazzCash payouts.",
     images: [`${SITE_URL}/y999.webp`],
   },
@@ -29,36 +29,16 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    q: "Is Y999 free to download in Pakistan?",
-    a: "Yes. The Y999 APK is free to install on Android. You can explore games with welcome chips before adding real money.",
+    q: "Can I download Y999 game app PK on PC?",
+    a: "Yes, it can be downloaded on PC. However, if you want to install it then you first need an APK emulator.",
   },
   {
-    q: "Which wallets does Y999 support?",
-    a: "Most Pakistani players use JazzCash and EasyPaisa for deposits and withdrawals. Bank transfer may also appear in the wallet menu depending on your build.",
+    q: "Can I get real money rewards on this app?",
+    a: "Yes, there are real money rewards available including welcome bonus, referral program and VIP bonuses.",
   },
   {
-    q: "What is the minimum deposit on Y999?",
-    a: "Minimum deposit amounts are shown inside the wallet screen and can change with promotions. Always confirm the live limit before you pay.",
-  },
-  {
-    q: "Can I play Y999 on iPhone?",
-    a: "The native APK targets Android. Some builds also open in a mobile browser; for the full install experience, Android is recommended.",
-  },
-  {
-    q: "How do Y999 withdrawals work?",
-    a: "Open Wallet, choose Withdraw, pick JazzCash or EasyPaisa, enter your registered number and amount, then submit. Processing time depends on verification and network load.",
-  },
-  {
-    q: "Is Y999 safe to use?",
-    a: "Download only from this site or the link we publish here, enable unknown-source installs carefully, and never share OTPs. Real-money play always carries risk — set limits.",
-  },
-  {
-    q: "Does Y999 have a referral program?",
-    a: "Yes. Share your invite code; when friends register and play, referral rewards can credit to your wallet. Details vary by campaign — see our referral guide.",
-  },
-  {
-    q: "What games are inside Y999?",
-    a: "Expect slots, Teen Patti and other card tables, fishing-style titles, sports-style markets, and live-style rooms depending on the current lobby catalogue.",
+    q: "What if I forget my password on Y999 game app?",
+    a: "If you do not remember your password then you can easily reset it via your SMS verification.",
   },
 ];
 
@@ -91,7 +71,7 @@ export default function Home() {
         "@type": "WebPage",
         "@id": `${SITE_URL}/#webpage`,
         url: `${SITE_URL}/`,
-        name: "Y999 APK Download Pakistan – JazzCash Game App",
+        name: "Y999 Game Pakistan | Free Download Official APK",
         isPartOf: { "@id": `${SITE_URL}/#website` },
         primaryImageOfPage: { "@id": `${SITE_URL}/#app-icon` },
       },
@@ -137,33 +117,33 @@ export default function Home() {
       },
       {
         "@type": "HowTo",
-        name: "How to download and install Y999 APK on Android",
-        description: "Install the Y999 APK on an Android phone in Pakistan.",
+        name: "How to download and install Y999 Game APK on Android",
+        description: "Install the Y999 Game APK on an Android phone in Pakistan.",
         totalTime: "PT5M",
         step: [
           {
             "@type": "HowToStep",
             position: 1,
-            name: "Open the download page",
-            text: "Visit y9999games.com.pk and tap Download Now on the official Y999 page.",
+            name: "Check system requirements",
+            text: "Check minimum system requirements, free storage space, and a stable internet connection.",
           },
           {
             "@type": "HowToStep",
             position: 2,
-            name: "Save the APK",
-            text: "Allow the browser to download the APK file into your Downloads folder.",
+            name: "Download Y999 Game",
+            text: "Click the download link and download the Y999 Game APK.",
           },
           {
             "@type": "HowToStep",
             position: 3,
-            name: "Allow unknown apps",
-            text: "In Android Settings, permit installs from your browser or file manager.",
+            name: "Enable unknown sources",
+            text: "Enable unknown sources in Android settings for your browser or file manager.",
           },
           {
             "@type": "HowToStep",
             position: 4,
-            name: "Install and open",
-            text: "Open the APK, confirm install, then launch Y999 to register or log in.",
+            name: "Install from Downloads",
+            text: "Open the APK from the Downloads folder and complete installation.",
           },
         ],
       },
@@ -179,28 +159,32 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 
+      {/* Hero */}
       <section className="py-8 md:py-16 px-4 md:px-8 max-w-7xl mx-auto" style={{ minHeight: "400px" }}>
         <div className="md:flex md:items-start md:justify-between md:space-x-12 lg:space-x-20">
           <div className="md:w-1/2 space-y-6">
             <div className="space-y-4">
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white">
-                Play Y999 Game Online with Fast PKR Withdrawals
-              </h1>
-              <p className="text-xl md:text-2xl font-semibold text-accent">
-                Android multi-game APK built for JazzCash & EasyPaisa players
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white">Y999 Game</h1>
+              <p className="text-2xl md:text-3xl lg:text-4xl font-semibold text-accent">
+                Pakistan&apos;s Most Trusted Gaming Platform 2026
               </p>
             </div>
 
             <p className="text-lg text-gray-300 leading-relaxed">
-              Y999 gathers slots, Teen Patti, card tables, and live-style rooms in one lightweight APK.
-              Pakistani players can top up and cash out through familiar wallets without learning a foreign payment flow.
+              Y999 Game is a Pakistani-style casino app with cards, slots, live games and local JazzCash &amp; EasyPaisa
+              payments — plus welcome bonuses, VIP rewards and a refer &amp; earn program.
             </p>
 
-            <div className="flex flex-col sm:flex-row items-center gap-4 justify-center sm:justify-start">
+            <div className="flex flex-col items-center sm:items-start gap-4">
               <DownloadButton />
-              <div className="flex items-center gap-2 text-sm text-gray-300" aria-label={`Rated ${APP.ratingValue} out of 5 from ${APP.ratingCount} ratings`}>
+              <div
+                className="flex flex-wrap items-center justify-center sm:justify-start gap-2 text-sm text-gray-300"
+                aria-label={`Rated ${APP.ratingValue} out of 5 from ${APP.ratingCount} ratings`}
+              >
                 <span className="text-accent font-bold text-lg">{APP.ratingValue}</span>
-                <span className="text-[#F59E0B]" aria-hidden="true">★★★★☆</span>
+                <span className="text-[#F59E0B]" aria-hidden="true">
+                  ★★★★☆
+                </span>
                 <span className="text-gray-400">({Number(APP.ratingCount).toLocaleString()})</span>
                 <span className="text-gray-500">· Free · Android · Game</span>
               </div>
@@ -220,7 +204,7 @@ export default function Home() {
                 <div className="text-gray-400 text-sm">App Size</div>
               </div>
             </div>
-            <p className="text-gray-400 text-sm italic">*Primary APK targets Android {APP.os.replace("Android ", "")}</p>
+            <p className="text-gray-400 text-sm italic">*Available for Android devices. PC via emulator.</p>
           </div>
 
           <div className="hidden md:block md:w-1/2 md:mt-8">
@@ -228,8 +212,8 @@ export default function Home() {
               <div style={{ width: "320px", height: "320px" }}>
                 <Image
                   src="/y999.webp"
-                  alt="Y999 official game APK icon for Pakistan Android download"
-                  title="Y999"
+                  alt="Y999 Game official APK icon for Pakistan"
+                  title="Y999 Game"
                   width={320}
                   height={320}
                   className="object-contain drop-shadow-2xl"
@@ -240,7 +224,7 @@ export default function Home() {
                   style={{ width: "100%", height: "100%", objectFit: "contain" }}
                 />
               </div>
-              <figcaption className="text-gray-400 text-xs mt-2">Y999 — multi-game APK for Pakistan</figcaption>
+              <figcaption className="text-gray-400 text-xs mt-2">Y999 Game — official APK for Pakistan</figcaption>
             </figure>
           </div>
           <div className="mt-8 md:hidden">
@@ -248,8 +232,8 @@ export default function Home() {
               <div style={{ width: "280px", height: "280px" }}>
                 <Image
                   src="/y999.webp"
-                  alt="Y999 official game APK icon for Pakistan Android download"
-                  title="Y999"
+                  alt="Y999 Game official APK icon for Pakistan"
+                  title="Y999 Game"
                   width={280}
                   height={280}
                   className="object-contain drop-shadow-2xl"
@@ -260,28 +244,30 @@ export default function Home() {
                   style={{ width: "100%", height: "100%", objectFit: "contain" }}
                 />
               </div>
-              <figcaption className="text-gray-400 text-xs mt-2">Y999 — multi-game APK for Pakistan</figcaption>
+              <figcaption className="text-gray-400 text-xs mt-2">Y999 Game — official APK for Pakistan</figcaption>
             </figure>
           </div>
         </div>
       </section>
 
+      {/* APK details */}
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto" id="download">
-        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-accent">Y999 APK details</h2>
+        <h2 className="text-2xl md:text-3xl font-bold mb-8 text-accent">Download Info Table</h2>
         <div className="overflow-hidden rounded-2xl shadow-2xl border border-gray-800">
           <table className="min-w-full divide-y divide-gray-800">
             <tbody className="divide-y divide-gray-800">
               {[
-                ["App Name", "Y999"],
+                ["App Name", "Y999 Game"],
                 ["Developer", "Y999 Game"],
-                ["Category", "Cards, Casino-style Games"],
+                ["Category", "Cards, Slots, Casino-style Games"],
                 ["Size", APP.size],
                 ["Latest Version", APP.version],
                 ["Required OS", APP.os],
                 ["Last Update", APP.updated],
                 ["Downloads", APP.downloads],
                 ["Rating", `${APP.ratingValue} / 5 (${Number(APP.ratingCount).toLocaleString()} ratings)`],
-                ["Language", APP.languages],
+                ["Language", "English, Urdu"],
+                ["Payments", "JazzCash, EasyPaisa, Bank"],
                 ["Price", "Free"],
               ].map(([label, value], i) => (
                 <tr key={label} className={i % 2 === 0 ? "bg-[#0A1A10]/60" : "bg-[#06100A]/60"}>
@@ -292,48 +278,12 @@ export default function Home() {
             </tbody>
           </table>
         </div>
-        <p className="mt-4 text-gray-400 text-sm">
-          Need the install walkthrough? Open the full{" "}
-          <Link href={ROUTES.download} className="text-accent hover:underline">
-            Y999 download guide
-          </Link>
-          .
-        </p>
       </section>
 
-      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
-        <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-6 text-accent">What is the Y999 game?</h2>
-          <p className="text-gray-300 leading-relaxed mb-4">
-            Y999 is an Android gaming lobby that mixes skill-leaning card tables with faster entertainment titles.
-            Instead of juggling several apps, you open one client, pick a room, and manage your balance from a single wallet.
-          </p>
-          <p className="text-gray-300 leading-relaxed">
-            For players in Pakistan, the practical advantage is local payment familiarity. JazzCash and EasyPaisa keep
-            deposits and withdrawals in PKR workflows you already use for bills and transfers. That lowers friction for
-            beginners who want a clear path from install to first session.
-          </p>
-        </div>
-      </section>
-
-      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
-        <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-3xl font-bold mb-6 text-accent">Why Pakistani players choose Y999</h2>
-          <p className="text-gray-300 leading-relaxed mb-4">
-            Search interest around Y999 usually clusters on APK download, JazzCash cashouts, referral codes, and safety.
-            The app answers those intents with a compact install size, a mixed game catalogue, and wallet screens that
-            speak the language of local mobile money.
-          </p>
-          <p className="text-gray-300 leading-relaxed">
-            Daily login extras and invite rewards give new accounts something to do before a large deposit. Combined with
-            short load times on mid-range phones, that keeps Y999 practical for evening sessions on mobile data.
-          </p>
-        </div>
-      </section>
-
+      {/* Screenshots */}
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-[#06100A] rounded-xl p-8 border border-gray-800">
-          <h2 className="text-3xl font-bold mb-10 text-accent text-center">Y999 app screenshots</h2>
+          <h2 className="text-3xl font-bold mb-10 text-accent text-center">Y999 Game App Screenshots</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               { src: "/y999-game.webp", alt: "Y999 game lobby showing available tables and slots", caption: "Game lobby" },
@@ -341,7 +291,6 @@ export default function Home() {
               { src: "/y999-deposit-money.webp", alt: "Y999 deposit money screen with wallet options", caption: "Deposit wallet" },
               { src: "/y999-account.webp", alt: "Y999 account profile and login area", caption: "Account screen" },
               { src: "/y999-referral-program.webp", alt: "Y999 referral program invite rewards screen", caption: "Referral rewards" },
-              { src: "/y999.webp", alt: "Y999 brand icon used on Android home screen", caption: "App icon" },
             ].map((img) => (
               <figure key={img.src} className="rounded-lg overflow-hidden">
                 <Image
@@ -362,39 +311,171 @@ export default function Home() {
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-8 text-accent">Key features of Y999</h2>
+          <h2 className="text-3xl font-bold mb-6 text-accent">Overview</h2>
+          <p className="text-gray-300 leading-relaxed">
+            There are numerous casino platforms available in the market but if you are looking for a reliable and a fresh
+            experience then Y999 game is your answer. Download this amazing game app and start playing your favorite games
+            such as cards and slot machines. It is designed for the Pakistani players and therefore allows you to use the
+            app easily through its bilingual interface. It also has many rewards and bonuses including referral program,
+            VIP club and cash back offers.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-3xl font-bold mb-6 text-accent">About Y999 Game</h2>
+          <p className="text-gray-300 leading-relaxed mb-4">
+            Mobile gaming apps are great to pass time whenever you are bored. Casino style apps are one of those gaming
+            apps that are popular these days. Not only you can enjoy games but also get some real money rewards. However
+            there are thousands of such apps available and it might be difficult for you to choose the best app to
+            download. So if you are looking for a legit and reliable gaming app then you should download Y999 game app. It
+            is a Pakistani style casino app with lots of different types of features.
+          </p>
+          <p className="text-gray-300 leading-relaxed">
+            Y999 game app is great for those who want to pass their time during their free time and also to make some cash.
+            You can start playing different types of games including traditional and modern poker, live games, slot
+            machines and sports. Most importantly you can enjoy these games without any worry because your information is
+            kept secure on the app. There is end to end encryption and many other security protocols. You can also enable
+            two factor authentication for safety.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Best Rewards, Bonuses and Promotions</h2>
+          <p className="text-gray-300 leading-relaxed mb-6">
+            One of the best features of casino style apps is that it offers bonuses and rewards. So unlike other gaming
+            apps, this app also has many important rewards and bonuses that are given below.
+          </p>
+
+          <div className="space-y-6">
+            <div className="bg-[#0A1A10] rounded-xl p-6 border-l-4 border-accent">
+              <h3 className="text-xl font-bold mb-3 text-accent">Welcome Bonus</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Y999 game app offers you a welcome bonus of free coins. It is available once you register on the app.
+                However if you are creating a duplicate account then you cannot claim this bonus. Make sure this is your
+                first time registering on the app using your phone number.
+              </p>
+            </div>
+            <div className="bg-[#0A1A10] rounded-xl p-6 border-l-4 border-accent">
+              <h3 className="text-xl font-bold mb-3 text-accent">First Deposit Bonus</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Luckily common new players also get their first deposit bonus. So whenever you are making your purchase on
+                the app, you will get some free coins. This offer is available on all types of transactions including bank
+                transfers, JazzCash and EasyPaisa.
+              </p>
+            </div>
+            <div className="bg-[#0A1A10] rounded-xl p-6 border-l-4 border-accent">
+              <h3 className="text-xl font-bold mb-3 text-accent">Cash Back Offers</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Most importantly there are cash back offers on slots and card games. So whenever you are trying to play
+                these games and not winning, you will get some of the percentage back.
+              </p>
+            </div>
+            <div className="bg-[#0A1A10] rounded-xl p-6 border-l-4 border-accent">
+              <h3 className="text-xl font-bold mb-3 text-accent">VIP Rewards</h3>
+              <p className="text-gray-300 leading-relaxed">
+                If you have been using this app for a long time, make sure to join a VIP club. This is important because it
+                is for the loyal players and offer many important features. You will get rewards like upgrade bonus, sign
+                in buffs and monthly bonuses.
+              </p>
+            </div>
+            <div className="bg-[#0A1A10] rounded-xl p-6 border-l-4 border-accent">
+              <h3 className="text-xl font-bold mb-3 text-accent">Seasonal Offers</h3>
+              <p className="text-gray-300 leading-relaxed">
+                There are also many seasonal offers depending on the time of the year. These days you can avail
+                independence offer and reward on the app.
+              </p>
+            </div>
+            <div className="bg-[#0A1A10] rounded-xl p-6 border-l-4 border-accent">
+              <h3 className="text-xl font-bold mb-3 text-accent">Download Y999 Game Bonus</h3>
+              <p className="text-gray-300 leading-relaxed">
+                For those players who download the app, you will get a download bonus. As soon as you download it there are
+                free coins available to you.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Y999 Game Refer and Earn Program</h2>
+          <p className="text-gray-300 leading-relaxed mb-4">
+            Y999 game app also has a referral program. Like other casino style apps, it also has a great option to avail.
+            So for example if you invite your friends on the app, you will get up to PKR 600 for free. For this you have to
+            register on the app, go to your profile and copy the link to share. You can also use QR code to invite users.
+          </p>
+          <figure className="max-w-sm mt-6">
+            <Image
+              src="/y999-referral-program.webp"
+              alt="Y999 Game refer and earn program screen"
+              width={360}
+              height={640}
+              className="rounded-lg w-full h-auto"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Important Features</h2>
+          <p className="text-gray-300 leading-relaxed mb-6">
+            This app has some of the best and unique features to enjoy. Here are some of the features that other apps might
+            not offer.
+          </p>
           <div className="space-y-6">
             {[
               {
-                title: "Wide game library",
-                body: "Slots, Teen Patti, fishing-style rooms, and live-style tables sit in one lobby. You switch categories without closing the app, which helps when you want a short spin after a longer card session.",
+                title: "Simple App",
+                body: "First of all, Y999 game app is really a simple app. It is created in a way that it is suitable for the new players as well as advanced players. It also contains many simple games so that you can start your gaming journey. Furthermore transactions and registration process is also simple.",
               },
               {
-                title: "Local wallet flow",
-                body: "Deposits and withdrawals lean on JazzCash and EasyPaisa. That matters for players who do not want international cards or slow bank-only rails for every top-up.",
+                title: "Variety in Games",
+                body: "There is a great variety in the games available. So if you open slot machines, card games or any other category you will find many different themes. These things will keep you engaged for a long time. Moreover with the latest updates new variants will be available.",
               },
               {
-                title: "Daily tasks and events",
-                body: "Login streaks, missions, and limited-time events add structure to the week. Completing small tasks can top up your balance between bigger sessions.",
+                title: "Real Money Rewards",
+                body: "Through the games and rewards, you can make real money bonuses. This is a rigid way to make money on Y999 Game. You can also check some tournaments to get Jackpot and withdraw your money.",
               },
               {
-                title: "Referral earning",
-                body: "Invite friends with your code. When they register and play, referral rewards may credit automatically — useful if you already share apps in WhatsApp groups.",
+                title: "Socialise",
+                body: "Through the live games as well as tournaments you can also engage and socialize with other players. Socialization is great because you can learn some tips and tricks from the advanced players. You can also communicate through Telegram or Facebook.",
               },
               {
-                title: "Lightweight Android build",
-                body: `Around ${APP.size}, Y999 installs quickly on common Pakistani Android devices running ${APP.os} and newer.`,
+                title: "Profile Management",
+                body: "Now you can also manage and customize your profile according to your preference. For example if you go to the settings you can change your name and players ID. Furthermore there is an option to switch between English and Urdu language. Finally you can link your social media accounts on Y999 Game.",
               },
               {
-                title: "In-app support path",
-                body: "When a deposit hangs or a login OTP fails, support channels inside the app (and our contact page) give you a place to escalate with screenshots and order IDs.",
+                title: "Demo Mode",
+                body: "For the new players who do not know the game rules, they can simply go to the demo mode and practice the games. This way they can learn the gameplay and the rules. Once you have become a pro player you can then invest some money and start playing the real games.",
+              },
+              {
+                title: "Local Wallet Transactions",
+                body: "If you want to deposit or withdraw your money, the process is really simple. On the app you can link Pakistani wallet accounts such as EasyPaisa and JazzCash. This will allow you to withdraw your cash instantly in a safe manner.",
+              },
+              {
+                title: "Smooth Performance",
+                body: "The performance of Y999 Game is also really smooth. You can download the app within few seconds and after that register on it in a easy way. There are no bugs and crashes on the app. You can also play the games without any buffering time.",
+              },
+              {
+                title: "Latest Updates",
+                body: "Keep checking the latest update of the APK so that you can regularly update it. With each update you can get new features to enjoy. First of all these will include new games, new variants and many other new rewards.",
+              },
+              {
+                title: "Generous Rewards",
+                body: "There are many rewards and bonuses and all of them are highly generous. If you do not know how to play games then you can claim rewards and bonuses and start making money on Y999 Game.",
               },
             ].map((f, i) => (
               <div key={f.title} className="bg-[#0A1A10] rounded-xl p-6 border-l-4 border-accent">
                 <h3 className="text-xl font-bold mb-3 text-accent">
                   {i + 1}. {f.title}
                 </h3>
-                <p className="text-gray-300">{f.body}</p>
+                <p className="text-gray-300 leading-relaxed">{f.body}</p>
               </div>
             ))}
           </div>
@@ -403,15 +484,25 @@ export default function Home() {
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Bonuses and rewards overview</h2>
-          <p className="text-gray-300 leading-relaxed mb-4">
-            New accounts often see a welcome package, then daily login chips, deposit match offers, and referral credits.
-            Exact percentages change with campaigns, so treat in-app banners as the source of truth for the day you claim.
-          </p>
-          <p className="text-gray-300 leading-relaxed">
-            For a deeper breakdown of invite codes and how not to waste bonus turnover, read{" "}
-            <Link href={`${ROUTES.blog}/${BLOG_POSTS[2].slug}`} className="text-accent hover:underline">
-              Y999 referral code and bonuses
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
+            How to Download and Install Y999 Game APK on Android?
+          </h2>
+          <ul className="list-disc pl-5 space-y-3 text-gray-300 mb-6">
+            <li>
+              First of all check all the minimum system requirements of the app. Check if you have enough space on the
+              phone and stable Internet connection.
+            </li>
+            <li>After that click on the link and download Y999 Game.</li>
+            <li>Once it is downloaded enable unknown sources in the settings.</li>
+            <li>Finally install it from the downloads folder.</li>
+          </ul>
+          <div className="flex justify-center">
+            <DownloadButton />
+          </div>
+          <p className="text-gray-400 text-sm mt-4">
+            Need more detail? See the{" "}
+            <Link href={ROUTES.download} className="text-accent hover:underline">
+              download guide page
             </Link>
             .
           </p>
@@ -420,19 +511,14 @@ export default function Home() {
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Download and install Y999</h2>
-          <ol className="list-decimal pl-5 space-y-3 text-gray-300">
-            <li>Open y9999games.com.pk on your Android browser and tap Download Now.</li>
-            <li>Save the APK, then allow installs from that browser or file manager in Settings.</li>
-            <li>Open the file, confirm installation, and launch Y999.</li>
-            <li>Register with your mobile number, verify OTP, and set a strong password.</li>
-          </ol>
-          <p className="text-gray-300 mt-6">
-            Full screenshots and troubleshooting live on the{" "}
-            <Link href={ROUTES.download} className="text-accent hover:underline">
-              download Y999 page
-            </Link>
-            . Prefer desktop? See{" "}
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Download and Install Steps for PC</h2>
+          <ul className="list-disc pl-5 space-y-3 text-gray-300">
+            <li>You can also enjoy games on a bigger screen if you download it on your PC. Click on the link and download the app.</li>
+            <li>Once it is downloaded, get an APK emulator like BlueStacks from Google Play Store.</li>
+            <li>Use the emulator to install Y999 Game on your PC.</li>
+          </ul>
+          <p className="text-gray-400 text-sm mt-4">
+            Full walkthrough:{" "}
             <Link href={ROUTES.pc} className="text-accent hover:underline">
               Y999 for PC
             </Link>
@@ -443,36 +529,137 @@ export default function Home() {
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Registration and login</h2>
-          <p className="text-gray-300 leading-relaxed mb-4">
-            Create an account with a Pakistani mobile number you control. Keep the same number for wallet payouts so
-            JazzCash or EasyPaisa name checks stay simple. After OTP verification, store your password offline — do not
-            reuse it from social apps.
-          </p>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How to Use The App on iOS Device?</h2>
           <p className="text-gray-300 leading-relaxed">
-            Stuck on OTP or password reset? Follow{" "}
-            <Link href={`${ROUTES.blog}/${BLOG_POSTS[1].slug}`} className="text-accent hover:underline">
-              create Y999 account and login
-            </Link>
-            .
+            This app cannot be directly downloaded on iOS device because APK files are not compatible with iPhone devices.
+            However you can click on the link and then open it on your browser. There you can register on it and start
+            playing the games.
           </p>
         </div>
       </section>
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Deposit and withdraw money</h2>
-          <p className="text-gray-300 leading-relaxed mb-4">
-            Open Wallet → Deposit, choose JazzCash or EasyPaisa, enter the amount, and complete payment in your wallet app.
-            For cashouts, pick Withdraw, confirm the registered number, and submit only after your account meets any
-            verification rules shown on screen.
-          </p>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
+            Step by Step Guide on How to Register and Create an Account
+          </h2>
+          <ul className="list-disc pl-5 space-y-3 text-gray-300">
+            <li>If you want to play the games and claim your rewards, it is important that you register on Y999 Game.</li>
+            <li>Once the download is complete click on the register button.</li>
+            <li>Enter your phone number and other important details.</li>
+            <li>Create a password and retype.</li>
+            <li>Verify through OTP received on your SMS.</li>
+            <li>Read all the terms and conditions and then click on register button.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Login Guide</h2>
           <p className="text-gray-300 leading-relaxed">
-            Step-by-step guides:{" "}
+            Once you have created an account, logging in on the app is really simple. All you have to do is open the app
+            and enter your details like phone number and your password to continue. You can also reset your password if you
+            do not remember your login details. For this you need SMS verification.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">How to Start Playing Games on Y999 Game?</h2>
+          <p className="text-gray-300 leading-relaxed">
+            Once you have completed download and registration process, playing games on the app is really easy. All you
+            have to do is check different categories of the games. If you want to play luck based games then you can try
+            slot machines otherwise there are many strategic games like cards. Check your account if you have some coins
+            that you can wager in the games. Otherwise you can purchase them or get your coins from different bonuses.
+          </p>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Popular Gaming Categories</h2>
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-xl font-bold text-accent mb-2">Color Prediction</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Start your gaming journey with the color prediction games which are really simple to play. It is the best
+                form of games for the new players and for those who want to try something new.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-accent mb-2">Fishing</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Fish shooting games are also bit advanced from color prediction but they are highly engaging. They can be
+                played by moderate to advanced players. You can select your weapon and then start targeting fishes to make
+                money.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-accent mb-2">Slots and Spins</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Check some slot machines and spins on the app. There are many high RTP options available. Once you spin the
+                reel you can then get a chance to win a jackpot.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-accent mb-2">Cards</h3>
+              <p className="text-gray-300 leading-relaxed">
+                There are also many card games available. You will find many different variables including traditional and
+                modern card games. These are strategic but sometimes luck plays a role.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-accent mb-2">Live</h3>
+              <p className="text-gray-300 leading-relaxed">
+                For the live games you can check examples like baccarat, poker, blackjack and many other games. These games
+                can be played in real time against the real players.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">
+            How to Deposit and Withdraw Money on Y999 Game App?
+          </h2>
+
+          <h3 className="text-xl font-bold text-accent mb-4">Deposit</h3>
+          <ul className="list-disc pl-5 space-y-2 text-gray-300 mb-6">
+            <li>If you want to play the games and you need some coins then you can purchase.</li>
+            <li>First of all login on Y999 Game and then go to your profile.</li>
+            <li>There you can see a deposit button click on it.</li>
+            <li>Now choose the bundle of your choice or just enter any amount starting from PKR 100 up to PKR 50,000.</li>
+            <li>Choose EasyPaisa or JazzCash as your payment option.</li>
+            <li>On the next page enter account holder name and account number.</li>
+            <li>Once you submit it click on deposit button.</li>
+            <li>After that verify the transaction through OTP.</li>
+            <li>Check if you have received the coins on your app.</li>
+          </ul>
+          <p className="text-gray-400 text-sm mb-8">
+            More detail:{" "}
             <Link href={ROUTES.deposit} className="text-accent hover:underline">
               deposit money in Y999
-            </Link>{" "}
-            and{" "}
+            </Link>
+            .
+          </p>
+
+          <h3 className="text-xl font-bold text-accent mb-4">Withdraw</h3>
+          <ul className="list-disc pl-5 space-y-2 text-gray-300">
+            <li>If you have above PKR 100 you can easily withdraw by clicking on withdraw button.</li>
+            <li>Now you can enter the amount in the box.</li>
+            <li>Choose how you want to receive the amount such as EasyPaisa or JazzCash.</li>
+            <li>If you have not entered your account number then click on + and enter all the details including your name.</li>
+            <li>Enter the transaction password and double check all the details.</li>
+            <li>Finally press the withdraw button.</li>
+            <li>You can also check if your transaction has been processed, pending or rejected.</li>
+            <li>In case it is rejected you can contact the customer support team and ask for help.</li>
+          </ul>
+          <p className="text-gray-400 text-sm mt-4">
+            More detail:{" "}
             <Link href={ROUTES.withdraw} className="text-accent hover:underline">
               withdraw money from Y999
             </Link>
@@ -483,68 +670,29 @@ export default function Home() {
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Payment methods in Pakistan</h2>
-          <ul className="space-y-3 text-gray-300">
-            <li>
-              <strong className="text-white">JazzCash</strong> — widely used for quick mobile top-ups and withdrawals to the same wallet number.
-            </li>
-            <li>
-              <strong className="text-white">EasyPaisa</strong> — alternate mobile wallet path with similar in-app steps.
-            </li>
-            <li>
-              <strong className="text-white">Bank options</strong> — some builds list bank transfer; check the live wallet menu for availability and fees.
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
-        <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Troubleshooting basics</h2>
-          <ul className="space-y-3 text-gray-300 list-disc pl-5">
-            <li>Install blocked → enable Unknown apps for your browser, then retry the APK.</li>
-            <li>OTP delay → wait 60 seconds, check SMS permission, or resend once on stable network.</li>
-            <li>Deposit pending → confirm the wallet SMS succeeded, then refresh Wallet; keep the order ID for support.</li>
-            <li>App lag → clear cache, close background apps, or reinstall the latest APK from this site.</li>
-          </ul>
-        </div>
-      </section>
-
-      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
-        <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Quick tips before you play</h2>
-          <p className="text-gray-300 leading-relaxed mb-4">
-            Start on lower tables, claim daily rewards before depositing large amounts, and stop after a planned loss limit.
-            Chasing losses is the fastest way to empty a JazzCash balance. More detail:{" "}
-            <Link href={`${ROUTES.blog}/${BLOG_POSTS[3].slug}`} className="text-accent hover:underline">
-              Y999 tips and common mistakes
-            </Link>
-            .
-          </p>
-        </div>
-      </section>
-
-      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
-        <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Pros and cons</h2>
-          <div className="grid md:grid-cols-2 gap-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Why Choose Y999 Game?</h2>
+          <div className="space-y-6">
             <div>
-              <h3 className="text-xl font-bold text-accent mb-3">Pros</h3>
-              <ul className="space-y-2 text-gray-300 list-disc pl-5">
-                <li>Mixed lobby (slots + cards) in one APK</li>
-                <li>JazzCash / EasyPaisa oriented wallet UX</li>
-                <li>Small install size for mid-range phones</li>
-                <li>Referral and daily reward loops</li>
-              </ul>
+              <h3 className="text-xl font-bold text-accent mb-2">Safe and Secure</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Unlike other casino platforms, Y999 game app is built with strong security in mind. Your information and
+                data can be protected with encryption. You can also go to the settings and turn on two factor
+                authentication.
+              </p>
             </div>
             <div>
-              <h3 className="text-xl font-bold text-accent mb-3">Cons</h3>
-              <ul className="space-y-2 text-gray-300 list-disc pl-5">
-                <li>Real-money risk — losses are possible</li>
-                <li>Android-first; iOS is not a native APK focus</li>
-                <li>Bonus rules can change without long notice</li>
-                <li>Fake mirror APKs exist — verify the source</li>
-              </ul>
+              <h3 className="text-xl font-bold text-accent mb-2">Different Games</h3>
+              <p className="text-gray-300 leading-relaxed">
+                On the app there is a great variety of games. Every game has a different variant and theme available. These
+                themes are not available on other apps so you can enjoy an immersive experience here.
+              </p>
+            </div>
+            <div>
+              <h3 className="text-xl font-bold text-accent mb-2">Local Design</h3>
+              <p className="text-gray-300 leading-relaxed">
+                Finally, due to the local design, this app is trending. It has bilingual interface, local wallet design and
+                an app that can be easily used by the Pakistani users.
+              </p>
             </div>
           </div>
         </div>
@@ -552,55 +700,66 @@ export default function Home() {
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Safety and responsible play</h2>
-          <p className="text-gray-300 leading-relaxed mb-4">
-            Only install Y999 from links published on {SITE_URL.replace("https://", "")}. Never share OTPs or wallet PINs.
-            Treat entertainment budgets separately from rent and bills. If a site promises “guaranteed income,” walk away.
-          </p>
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Tips to Play</h2>
+          <ul className="list-disc pl-5 space-y-3 text-gray-300">
+            <li>
+              You first need to check terms and conditions of the app. It also states that you have to be above 18 years
+              old to register on the app.
+            </li>
+            <li>
+              You also have to check rules and the gameplay of the games before playing. You can also practice these games
+              in the guest mode.
+            </li>
+            <li>
+              Always start with a small amount. When you are making a deposit as a first time user then you should start
+              with PKR 100 to avoid the risk.
+            </li>
+            <li>While playing the games you should play them fairly and be respectful to other players.</li>
+            <li>There are many high RTP games that you can try if you want lots of money.</li>
+            <li>Finally take this app as a source of entertainment and never rely on it for your main earning.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
+        <div className="bg-secondary rounded-xl p-8">
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Review</h2>
           <p className="text-gray-300 leading-relaxed">
-            Read our full safety article:{" "}
-            <Link href={`${ROUTES.blog}/${BLOG_POSTS[0].slug}`} className="text-accent hover:underline">
-              Is Y999 safe, real or fake in Pakistan?
-            </Link>
+            I have personally used different casino apps for the past few years. There were many great experiences however
+            Y999 game app is one of the best that I have used. It has all my favorite games, the rewards and bonuses are
+            also generous and the app itself is very easy to use. I would definitely recommend you to check it.
           </p>
         </div>
       </section>
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Customer support</h2>
-          <p className="text-gray-300 leading-relaxed">
-            Use in-app help for transaction IDs and login issues. For site questions, visit{" "}
-            <Link href={ROUTES.contact} className="text-accent hover:underline">
-              Contact Us
-            </Link>{" "}
-            or email support from the contact page. Include screenshots and the time of the problem.
+          <h2 className="text-2xl md:text-3xl font-bold mb-6 text-accent">Conclusion</h2>
+          <p className="text-gray-300 leading-relaxed mb-6">
+            In conclusion, Y999 game app is an online casino platform that was recently introduced. It has entertainment,
+            fun and earning options. You can play the games like slot machines and fish shooting games. Furthermore there
+            are popular categories like cards and live games. These games can also be practiced in the demo mode. Most
+            importantly this app focuses on secure play for Pakistani users. On the app there are local wallet payments
+            available including JazzCash and EasyPaisa. So if you are looking for a reliable gaming app then this is your
+            chance to download Y999 game app.
           </p>
+          <div className="flex justify-center">
+            <DownloadButton />
+          </div>
         </div>
       </section>
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
         <div className="bg-secondary rounded-xl p-8">
-          <h2 className="text-2xl md:text-3xl font-bold mb-8 text-accent">Frequently asked questions</h2>
+          <h2 className="text-2xl md:text-3xl font-bold mb-8 text-accent">FAQs</h2>
           <div className="space-y-6">
             {faqs.map((f) => (
               <div key={f.q}>
                 <h3 className="text-lg font-semibold text-white mb-2">{f.q}</h3>
-                <p className="text-gray-300">{f.a}</p>
+                <p className="text-gray-300 leading-relaxed">{f.a}</p>
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto">
-        <div className="bg-secondary rounded-xl p-8 text-center">
-          <h2 className="text-2xl md:text-3xl font-bold mb-4 text-accent">Ready to try Y999?</h2>
-          <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
-            Download the latest APK, register with your own number, and explore tables at a stake you can afford.
-            Local wallets keep the money path clear — responsible limits keep the session healthy.
-          </p>
-          <DownloadButton />
         </div>
       </section>
     </>

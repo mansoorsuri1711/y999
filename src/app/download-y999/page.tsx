@@ -64,7 +64,7 @@ export default function DownloadPage() {
       </p>
 
       <div className="flex flex-col sm:flex-row items-center gap-4 mb-8">
-        <DownloadButton />
+        <DownloadButton href="/" />
         <p className="text-sm text-gray-400">
           {APP.ratingValue} ★ · {Number(APP.ratingCount).toLocaleString()} ratings · Free · Android · Game
         </p>
@@ -105,7 +105,7 @@ export default function DownloadPage() {
       </section>
 
       <div className="text-center py-6">
-        <DownloadButton label="DOWNLOAD Y999 APK" />
+        <DownloadButton href="/" label="DOWNLOAD Y999 APK" />
       </div>
     </div>
   );

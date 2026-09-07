@@ -29,7 +29,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Y999 APK Download Pakistan – JazzCash Game App",
+    default: "Y999 Game Pakistan | Free Download Official APK",
     template: `%s | ${SITE_NAME}`,
   },
   description:
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: "Y999 APK Download Pakistan – JazzCash Game App",
+    title: "Y999 Game Pakistan | Free Download Official APK",
     description:
       "Download Y999 APK for Android. Slots, Teen Patti, cards & more with JazzCash and EasyPaisa payouts in Pakistan.",
     url: SITE_URL,
@@ -90,7 +90,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Y999 APK Download Pakistan – JazzCash Game App",
+    title: "Y999 Game Pakistan | Free Download Official APK",
     description:
       "Download Y999 APK for Android. Play and cash out with JazzCash & EasyPaisa.",
     images: [`${SITE_URL}/y999.webp`],
