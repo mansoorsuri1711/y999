@@ -12,6 +12,9 @@
 /.next/
 /out/
 
+# scrape / research cache (do not watch or commit)
+.firecrawl/
+
 # production
 /build
 

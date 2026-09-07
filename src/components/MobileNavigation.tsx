@@ -4,8 +4,8 @@ import { useState, useEffect, type ReactNode } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
-
-import DownloadButton from '@/components/DownloadButton';
+import DownloadButton from './DownloadButton';
+import { APP, ROUTES, SITE_NAME } from '@/lib/site';
 
 type NavItem = {
   href: string;
@@ -21,7 +21,7 @@ const Chevron = () => (
 
 const MAIN_LINKS: NavItem[] = [
   {
-    href: '/',
+    href: ROUTES.home,
     label: 'Home',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -30,7 +30,7 @@ const MAIN_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/download-3-patti-world',
+    href: ROUTES.download,
     label: 'Download',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -42,7 +42,7 @@ const MAIN_LINKS: NavItem[] = [
 
 const GUIDE_LINKS: NavItem[] = [
   {
-    href: '/deposit-money-in-3-patti-world',
+    href: ROUTES.deposit,
     label: 'Deposit Guide',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -51,7 +51,7 @@ const GUIDE_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/withdraw-money-from-3-patti-world',
+    href: ROUTES.withdraw,
     label: 'Withdraw Guide',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -60,7 +60,7 @@ const GUIDE_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/3-patti-world-for-pc',
+    href: ROUTES.pc,
     label: 'PC Version',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -72,7 +72,7 @@ const GUIDE_LINKS: NavItem[] = [
 
 const INFO_LINKS: NavItem[] = [
   {
-    href: '/about-us',
+    href: ROUTES.about,
     label: 'About Us',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -81,7 +81,7 @@ const INFO_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/blog',
+    href: ROUTES.blog,
     label: 'Blog',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -90,7 +90,7 @@ const INFO_LINKS: NavItem[] = [
     ),
   },
   {
-    href: '/contact-us',
+    href: ROUTES.contact,
     label: 'Contact Us',
     icon: (
       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-5 h-5">
@@ -113,16 +113,13 @@ function NavSection({
 }) {
   return (
     <div className="mb-2">
-      <p className="text-[11px] font-semibold tracking-widest text-gray-500 uppercase px-1 pt-5 pb-2">
-        {title}
-      </p>
+      <p className="text-[11px] font-semibold tracking-widest text-gray-500 uppercase px-1 pt-5 pb-2">{title}</p>
       <ul className="space-y-0.5">
         {items.map((item) => {
           const isActive =
             item.href === '/'
               ? pathname === '/'
               : pathname === item.href || pathname.startsWith(`${item.href}/`);
-
           return (
             <li key={item.href}>
               <Link
@@ -132,11 +129,7 @@ function NavSection({
                   isActive ? 'text-accent' : 'text-white hover:text-accent'
                 }`}
               >
-                <span
-                  className={`transition-colors flex-shrink-0 ${
-                    isActive ? 'text-accent' : 'text-gray-400 group-hover:text-accent'
-                  }`}
-                >
+                <span className={`transition-colors flex-shrink-0 ${isActive ? 'text-accent' : 'text-gray-400 group-hover:text-accent'}`}>
                   {item.icon}
                 </span>
                 <span className="flex-1 text-[15px] font-medium">{item.label}</span>
@@ -200,25 +193,17 @@ export default function MobileNavigation() {
       </button>
 
       {isOpen && (
-        <div className="fixed inset-0 z-50 flex flex-col bg-[#080A21]">
-          {/* Header */}
+        <div className="fixed inset-0 z-50 flex flex-col bg-[#06100A]">
           <div className="flex justify-between items-center px-5 py-4 border-b border-gray-800/80">
             <Link href="/" className="flex items-center gap-3" onClick={close}>
               <div className="relative w-9 h-9 flex-shrink-0 rounded-lg overflow-hidden">
-                <Image
-                  src="/3-patti-world.webp"
-                  alt="3 Patti World Logo"
-                  fill
-                  sizes="36px"
-                  className="object-contain"
-                  priority
-                />
+                <Image src="/y999.webp" alt="Y999 logo" fill sizes="36px" className="object-contain" priority />
               </div>
-              <span className="text-white text-lg font-bold tracking-tight">3 Patti World</span>
+              <span className="text-white text-lg font-bold tracking-tight">{SITE_NAME}</span>
             </Link>
             <button
               onClick={close}
-              className="flex items-center justify-center w-10 h-10 rounded-full bg-[#1a1f35] text-white hover:bg-[#252b45] transition-colors"
+              className="flex items-center justify-center w-10 h-10 rounded-full bg-[#0A1A10] text-white hover:bg-[#12301A] transition-colors"
               aria-label="Close menu"
             >
               <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" className="w-5 h-5" aria-hidden="true">
@@ -227,9 +212,8 @@ export default function MobileNavigation() {
             </button>
           </div>
 
-          {/* Scrollable nav */}
           <div className="relative flex-1 overflow-y-auto">
-            <div className="absolute right-0 top-0 bottom-0 w-1 bg-[#0BA5E9]" aria-hidden="true" />
+            <div className="absolute right-0 top-0 bottom-0 w-1 bg-[#22C55E]" aria-hidden="true" />
             <nav className="px-5 py-2 pb-6">
               <NavSection title="MAIN" items={MAIN_LINKS} pathname={pathname} onNavigate={close} />
               <NavSection title="GUIDES" items={GUIDE_LINKS} pathname={pathname} onNavigate={close} />
@@ -237,11 +221,10 @@ export default function MobileNavigation() {
             </nav>
           </div>
 
-          {/* Download CTA */}
           <div className="px-5 pt-4 pb-8 border-t border-gray-800/80 flex flex-col items-center">
             <DownloadButton size="sm" />
             <p className="text-center text-gray-500 text-xs mt-3">
-              49MB · Android 5.0+ · V1.168(1) (2026 Update)
+              {APP.size} · {APP.os} · {APP.version} ({APP.updated})
             </p>
           </div>
         </div>

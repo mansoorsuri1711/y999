@@ -1,16 +1,16 @@
 {
-  "name": "3pattiworldapp",
+  "name": "y999-games",
   "version": "1.0.0",
-  "description": "3 Patti World - Pakistan's Premier Teen Patti Gaming Platform",
+  "description": "Y999 Game APK – Pakistani multi-game earning platform with JazzCash & EasyPaisa",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "NODE_OPTIONS='--max-old-space-size=4096' next dev --port 3000",
+    "dev:clean": "rm -rf .next && npm run dev",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
   },
   "dependencies": {
-    "critters": "^0.0.23",
     "next": "^16.2.12",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
@@ -39,10 +39,9 @@
   },
   "browserslist": {
     "production": [
-      "chrome >= 90",
-      "firefox >= 88",
-      "safari >= 14",
-      "edge >= 90"
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
     ],
     "development": [
       "last 1 chrome version",

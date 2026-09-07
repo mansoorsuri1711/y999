@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import DeferredStyles from "@/components/DeferredStyles";
 import ScrollToTopWrapper from "@/components/ScrollToTopWrapper";
 import WebVitalsTracker from "@/components/WebVitalsTracker";
+import { SITE_URL, SITE_NAME, SUPPORT_EMAIL } from "@/lib/site";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -20,99 +21,83 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 5,
   userScalable: true,
-  themeColor: "#06091F",
+  themeColor: "#06100A",
   viewportFit: "cover",
   interactiveWidget: "resizes-visual",
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://3pattiworldapp.com.pk'),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "3 Patti World Pakistan v1.168 Free Download Official APK",
-    template: "%s | 3 Patti World"
+    default: "Y999 APK Download Pakistan – JazzCash Game App",
+    template: `%s | ${SITE_NAME}`,
   },
-  description: "3 Patti World 2026 - Download Teen Patti World APK for Android. Play with friends, earn real cash, daily rewards. JazzCash & EasyPaisa withdrawals.",
+  description:
+    "Download Y999 APK for Android in Pakistan. Play slots, Teen Patti, cards & live games. Deposit and withdraw with JazzCash & EasyPaisa.",
   keywords: [
-    "3 Patti World",
-    "Teen Patti World",
-    "3 Patti World APK",
-    "3 Patti World download",
-    "Teen Patti World APK",
-    "3 Patti World Pakistan",
-    "3Patti World game",
-    "Teen Patti Pakistan",
-    "3 Patti earning game",
-    "3 Patti World 2026"
+    "Y999",
+    "Y999 APK",
+    "Y999 download",
+    "Y999 game Pakistan",
+    "Y999 JazzCash",
+    "Y999 EasyPaisa",
+    "Y999 earning app",
   ],
-  authors: [{ name: "3 Patti World Team" }],
-  creator: "3 Patti World",
-  publisher: "3 Patti World",
+  authors: [{ name: "Y999 Team" }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
   robots: {
     index: true,
     follow: true,
     googleBot: {
       index: true,
       follow: true,
-      'max-video-preview': -1,
-      'max-image-preview': 'large',
-      'max-snippet': -1,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
   },
   icons: {
     icon: [
-      { url: '/favicon.ico', sizes: 'any' },
-      { url: '/3-patti-world.webp', type: 'image/webp', sizes: '1000x1000' }
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/y999.webp", type: "image/webp", sizes: "512x512" },
     ],
-    apple: [
-      { url: '/3-patti-world.webp', sizes: '180x180' }
-    ],
-    shortcut: '/favicon.ico'
+    apple: [{ url: "/y999.webp", sizes: "180x180" }],
+    shortcut: "/favicon.ico",
   },
   verification: {
     google: "8a7c21f6e90a89ef",
   },
   alternates: {
-    canonical: "https://3pattiworldapp.com.pk",
+    canonical: SITE_URL,
   },
   openGraph: {
-    title: "3 Patti World Pakistan v1.168 Free Download Official APK",
-    description: "3 Patti World 2026 - Download Teen Patti World APK. Play with friends, earn real cash, daily rewards. JazzCash & EasyPaisa withdrawals.",
-    url: "https://3pattiworldapp.com.pk",
-    siteName: "3 Patti World",
+    title: "Y999 APK Download Pakistan – JazzCash Game App",
+    description:
+      "Download Y999 APK for Android. Slots, Teen Patti, cards & more with JazzCash and EasyPaisa payouts in Pakistan.",
+    url: SITE_URL,
+    siteName: SITE_NAME,
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://3pattiworldapp.com.pk/feature/og-image.webp",
-        width: 1200,
-        height: 630,
-        alt: "3 Patti World - Teen Patti Earning Game",
+        url: `${SITE_URL}/y999.webp`,
+        width: 512,
+        height: 512,
+        alt: "Y999 Game APK for Pakistan",
       },
-      {
-        url: "https://3pattiworldapp.com.pk/feature/og-image-square.webp",
-        width: 800,
-        height: 800,
-        alt: "3 Patti World - Teen Patti Earning Game",
-      }
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "3 Patti World Pakistan v1.168 Free Download Official APK",
-    description: "3 Patti World 2026 - Download Teen Patti World APK. Play with friends, earn real cash, daily rewards.",
-    creator: "@3pattiworld",
-    images: [
-      {
-        url: "https://3pattiworldapp.com.pk/feature/twitter-card.webp",
-        width: 1200,
-        height: 600,
-        alt: "3 Patti World - Teen Patti Earning Game",
-      }
-    ],
+    title: "Y999 APK Download Pakistan – JazzCash Game App",
+    description:
+      "Download Y999 APK for Android. Play and cash out with JazzCash & EasyPaisa.",
+    images: [`${SITE_URL}/y999.webp`],
   },
-  applicationName: "3 Patti World",
+  applicationName: SITE_NAME,
   category: "Gaming",
-  classification: "Teen Patti Gaming Platform",
+  classification: "Multi-Game Earning Platform",
 };
 
 export default function RootLayout({
@@ -125,33 +110,33 @@ export default function RootLayout({
       <head>
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-status-bar-style" content="black" />
-        {/* GEO: geographic targeting for Pakistan (AEO/GEO) */}
         <meta name="geo.region" content="PK" />
         <meta name="geo.placename" content="Pakistan" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" href="/3-patti-world.webp" type="image/webp" sizes="1000x1000" />
+        <link rel="icon" href="/y999.webp" type="image/webp" sizes="512x512" />
         <link rel="shortcut icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" href="/3-patti-world.webp" sizes="180x180" />
+        <link rel="apple-touch-icon" href="/y999.webp" sizes="180x180" />
 
-        {/* Preconnect to external domains for faster loading */}
-        <link rel="preconnect" href="https://www.googletagmanager.com" crossOrigin="anonymous" />
+        <link
+          rel="preconnect"
+          href="https://www.googletagmanager.com"
+          crossOrigin="anonymous"
+        />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
-        
-        {/* Defer manifest to avoid critical path (374ms latency) - load after page interactive */}
+
         <Script id="deferred-manifest" strategy="lazyOnload">
           {`(function(){var l=document.createElement('link');l.rel='manifest';l.href='/manifest.json';document.head.appendChild(l);})();`}
         </Script>
-        {/* Google Analytics - only load if GA ID is set in env (use NEXT_PUBLIC_GA_MEASUREMENT_ID) */}
-        {typeof process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID === 'string' &&
-         process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID &&
-         !/^G-XXXXXXXXXX$/i.test(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID) && (
-          <>
-            <Script
-              src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}`}
-              strategy="lazyOnload"
-            />
-            <Script id="google-analytics" strategy="lazyOnload">
-              {`
+        {typeof process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID === "string" &&
+          process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID &&
+          !/^G-XXXXXXXXXX$/i.test(process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID) && (
+            <>
+              <Script
+                src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID}`}
+                strategy="lazyOnload"
+              />
+              <Script id="google-analytics" strategy="lazyOnload">
+                {`
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){dataLayer.push(arguments);}
                 gtag('js', new Date());
@@ -161,30 +146,28 @@ export default function RootLayout({
                   transport_type: 'beacon'
                 });
               `}
-            </Script>
-          </>
-        )}
+              </Script>
+            </>
+          )}
       </head>
       <body
         className={`${poppins.className} antialiased bg-primary text-white min-h-screen flex flex-col`}
         style={{
-          backgroundImage: "radial-gradient(circle at 10% 20%, rgba(10, 16, 41, 0.4) 0%, rgba(6, 9, 31, 0.01) 90%)",
+          backgroundImage:
+            "radial-gradient(circle at 12% 18%, rgba(34, 197, 94, 0.12) 0%, rgba(6, 16, 10, 0.02) 55%)",
           backgroundAttachment: "fixed",
-          minHeight: "100vh"
+          minHeight: "100vh",
         }}
         suppressHydrationWarning
       >
-        <div className="stars-bg fixed inset-0 z-0 opacity-20"></div>
+        <div className="stars-bg fixed inset-0 z-0 opacity-20" />
         <Header />
-        <main className="flex-grow relative z-10">
-        {children}
-        </main>
+        <main className="flex-grow relative z-10">{children}</main>
         <DeferredStyles />
         <Footer />
         <ScrollToTopWrapper />
         <WebVitalsTracker />
-        
-        {/* Organization schema – sitewide signal for Google */}
+
         <Script
           id="organization-schema"
           type="application/ld+json"
@@ -192,29 +175,30 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              "@id": "https://3pattiworldapp.com.pk/#organization",
-              "name": "3 Patti World",
-              "url": "https://3pattiworldapp.com.pk",
-              "logo": {
+              "@id": `${SITE_URL}/#organization`,
+              name: SITE_NAME,
+              url: SITE_URL,
+              logo: {
                 "@type": "ImageObject",
-                "url": "https://3pattiworldapp.com.pk/3-patti-world.webp",
-                "width": 1000,
-                "height": 1000
+                url: `${SITE_URL}/y999.webp`,
+                width: 512,
+                height: 512,
               },
-              "description": "3 Patti World is Pakistan's premier Teen Patti gaming platform with real cash rewards. Download APK, play Teen Patti, Rummy, Dragon vs Tiger. JazzCash and EasyPaisa deposits and withdrawals.",
-              "areaServed": { "@type": "Country", "name": "Pakistan", "alternateName": "PK" },
-              "contactPoint": {
+              description:
+                "Y999 is a multi-game Android app for Pakistani players with slots, Teen Patti, cards, and JazzCash / EasyPaisa cashouts.",
+              areaServed: {
+                "@type": "Country",
+                name: "Pakistan",
+                alternateName: "PK",
+              },
+              contactPoint: {
                 "@type": "ContactPoint",
-                "contactType": "Customer Support",
-                "email": "support@3pattiworldapp.com.pk",
-                "areaServed": "PK",
-                "availableLanguage": ["English", "Urdu"]
+                contactType: "Customer Support",
+                email: SUPPORT_EMAIL,
+                areaServed: "PK",
+                availableLanguage: ["English"],
               },
-              "sameAs": [
-                "https://www.facebook.com/share/1brVugEVok/?mibextid=wwXIfr",
-                "https://twitter.com/3pattiworldapp"
-              ]
-            })
+            }),
           }}
         />
       </body>

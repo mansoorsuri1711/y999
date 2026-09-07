@@ -34,12 +34,12 @@ export default function DownloadButton({
       href={DOWNLOAD_APP_URL}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="Download 3 Patti World APK for Android"
-      className={`download-btn inline-flex items-center justify-center gap-3 rounded-full border-2 border-[#0ea5e9] bg-[#06091F] text-white font-semibold hover:bg-[#0ea5e9]/10 transition-all group ${sizeClasses[size]} ${className}`}
+      aria-label="Download Y999 APK for Android"
+      className={`download-btn inline-flex items-center justify-center gap-3 rounded-full border-2 border-[#4ADE80] bg-[#06100A] text-white font-semibold hover:bg-[#22C55E]/15 transition-all group ${sizeClasses[size]} ${className}`}
     >
       <span>{label}</span>
       <span
-        className={`download-icon flex-shrink-0 rounded-full bg-[#f97316] group-hover:scale-110 transition-transform ${iconSizeClasses[size]}`}
+        className={`download-icon flex-shrink-0 rounded-full bg-[#F59E0B] group-hover:scale-110 transition-transform ${iconSizeClasses[size]}`}
       >
         <svg
           className={svgSizeClasses[size]}

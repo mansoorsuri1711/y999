@@ -1,11 +1,11 @@
 {
-  "name": "3 Patti World",
-  "short_name": "3 Patti World",
-  "description": "Pakistan's premier Teen Patti gaming platform. Earn real cash with JazzCash & EasyPaisa. Earn real cash rewards!",
+  "name": "Y999",
+  "short_name": "Y999",
+  "description": "Y999 game APK for Pakistan — slots, Teen Patti, JazzCash & EasyPaisa.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#06091F",
-  "theme_color": "#06091F",
+  "background_color": "#06100A",
+  "theme_color": "#06100A",
   "icons": [
     {
       "src": "/favicon.ico",
@@ -13,8 +13,8 @@
       "type": "image/x-icon"
     },
     {
-      "src": "/3-patti-world.webp",
-      "sizes": "1000x1000",
+      "src": "/y999.webp",
+      "sizes": "512x512",
       "type": "image/webp",
       "purpose": "any maskable"
     }

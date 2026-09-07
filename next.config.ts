@@ -1,28 +1,27 @@
 import type { NextConfig } from "next";
 
 /**
- * 3 Patti World - Next.js Configuration
- * Single config for Next.js 16 (Turbopack default)
+ * Y999 Games - Next.js Configuration
+ * Domain: y9999games.com.pk
+ *
+ * Note: optimizeCss / inlineCss / Critters are intentionally OFF.
+ * They can exhaust RAM and freeze macOS during `next dev`.
  */
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   compress: true,
 
-  // Silence Next 16 Turbopack + webpack warning; keep webpack for --webpack builds
-  turbopack: {},
+  // Keep Turbopack lean; ignore scrape/cache dirs from watching
+  turbopack: {
+    // Prevent accidental tracing outside the project
+  },
 
   compiler: {
     removeConsole: process.env.NODE_ENV === "production",
   },
 
   images: {
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "slotspk.com.pk",
-      },
-    ],
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 31536000,
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
@@ -32,37 +31,24 @@ const nextConfig: NextConfig = {
 
   async redirects() {
     return [
-      { source: "/3-patti-world-logo.webp", destination: "/3-patti-world.webp", permanent: true },
-      { source: "/download-card-rummy", destination: "/download-3-patti-world", permanent: true },
-      { source: "/deposit-money-in-card-rummy", destination: "/deposit-money-in-3-patti-world", permanent: true },
-      { source: "/withdraw-money-from-card-rummy", destination: "/withdraw-money-from-3-patti-world", permanent: true },
-      { source: "/card-rummy-for-pc", destination: "/3-patti-world-for-pc", permanent: true },
-      { source: "/blog/is-card-rummy-real-or-fake", destination: "/blog/is-3-patti-world-real-or-fake", permanent: true },
-      { source: "/blog/create-card-rummy-account-and-login", destination: "/blog/create-3-patti-world-account-and-login", permanent: true },
-      { source: "/blog/tips-to-win-big-in-card-rummy", destination: "/blog/tips-to-win-big-in-3-patti-world", permanent: true },
-      { source: "/blog/card-rummy-app-review-2026", destination: "/blog/3-patti-world-app-review-2026", permanent: true },
-      { source: "/blog/card-rummy-bonuses-vip-guide", destination: "/blog/3-patti-world-bonuses-vip-guide", permanent: true },
-      { source: "/blog/card-rummy-tips-10-smart-tricks", destination: "/blog/3-patti-world-tips-10-smart-tricks", permanent: true },
-      { source: "/blog/how-to-use-card-rummy-app-pakistan-guide-2026", destination: "/blog/how-to-use-3-patti-world-app-pakistan-guide-2026", permanent: true },
-      { source: "/blog/is-card-rummy-safe-legal-pakistan", destination: "/blog/is-3-patti-world-safe-legal-pakistan", permanent: true },
-      { source: "/blog/responsible-gaming-guide-card-rummy", destination: "/blog/responsible-gaming-guide-3-patti-world", permanent: true },
-      { source: "/blog/3patti-blue-vs-card-rummy", destination: "/blog/3patti-blue-vs-3-patti-world", permanent: true },
-      { source: "/blog/3patti-gold-vs-card-rummy", destination: "/blog/3patti-gold-vs-3-patti-world", permanent: true },
-      { source: "/blog/3patti-lucky-vs-card-rummy", destination: "/blog/3patti-lucky-vs-3-patti-world", permanent: true },
-      { source: "/blog/3patti-room-vs-card-rummy", destination: "/blog/3patti-room-vs-3-patti-world", permanent: true },
-    ];
-  },
-
-  async rewrites() {
-    return [
-      {
-        source: "/.well-known/:path*",
-        destination: "/.well-known/:path*",
-      },
-      {
-        source: "/3-patti-blue-logo.webp",
-        destination: "/3-patti-world.webp",
-      },
+      { source: "/download-3-patti-world", destination: "/download-y999", permanent: true },
+      { source: "/deposit-money-in-3-patti-world", destination: "/deposit-money-in-y999", permanent: true },
+      { source: "/withdraw-money-from-3-patti-world", destination: "/withdraw-money-from-y999", permanent: true },
+      { source: "/3-patti-world-for-pc", destination: "/y999-for-pc", permanent: true },
+      { source: "/download-card-rummy", destination: "/download-y999", permanent: true },
+      { source: "/deposit-money-in-card-rummy", destination: "/deposit-money-in-y999", permanent: true },
+      { source: "/withdraw-money-from-card-rummy", destination: "/withdraw-money-from-y999", permanent: true },
+      { source: "/card-rummy-for-pc", destination: "/y999-for-pc", permanent: true },
+      { source: "/blog/is-3-patti-world-safe-legal-pakistan", destination: "/blog/is-y999-safe-real-or-fake-pakistan", permanent: true },
+      { source: "/blog/is-3-patti-world-real-or-fake", destination: "/blog/is-y999-safe-real-or-fake-pakistan", permanent: true },
+      { source: "/blog/create-3-patti-world-account-and-login", destination: "/blog/y999-account-create-and-login", permanent: true },
+      { source: "/blog/create-account-login", destination: "/blog/y999-account-create-and-login", permanent: true },
+      { source: "/blog/3-patti-world-bonuses-vip-guide", destination: "/blog/y999-referral-code-and-bonuses", permanent: true },
+      { source: "/blog/tips-to-win-big-in-3-patti-world", destination: "/blog/y999-tips-common-mistakes-to-avoid", permanent: true },
+      { source: "/blog/3-patti-world-tips-10-smart-tricks", destination: "/blog/y999-tips-common-mistakes-to-avoid", permanent: true },
+      { source: "/api/robots", destination: "/robots.txt", permanent: true },
+      { source: "/api/sitemap", destination: "/sitemap-index.xml", permanent: true },
+      { source: "/sitemap.xml", destination: "/sitemap-index.xml", permanent: true },
     ];
   },
 
@@ -82,7 +68,6 @@ const nextConfig: NextConfig = {
           },
         ],
       },
-      // Long-cache only hashed static assets (not HTML pages, not /_next/static override in a way that breaks Turbopack/dev)
       {
         source: "/css/:path*",
         headers: [
@@ -105,34 +90,26 @@ const nextConfig: NextConfig = {
     ];
   },
 
-  // Used when running with `next dev --webpack` / `next build --webpack`
-  webpack: (config, { isServer }) => {
-    if (!isServer) {
-      config.resolve.fallback = {
-        ...config.resolve.fallback,
-        fs: false,
-      };
-      config.target = ["web", "es2022"];
-      config.resolve.alias = {
-        ...config.resolve.alias,
-        "../build/polyfills/polyfill-module": false,
-        "next/dist/build/polyfills/polyfill-module": false,
+  // Only applied when using --webpack; keep watch ignores for safety
+  webpack: (config, { dev }) => {
+    if (dev) {
+      config.watchOptions = {
+        ...(config.watchOptions || {}),
+        ignored: [
+          "**/node_modules/**",
+          "**/.git/**",
+          "**/.next/**",
+          "**/.firecrawl/**",
+          "**/agent-transcripts/**",
+        ],
       };
     }
     return config;
   },
 
   experimental: {
-    optimizeCss: true,
-    inlineCss: true,
+    // Do NOT enable optimizeCss / inlineCss here — Critters freezes low-RAM Macs in dev.
     scrollRestoration: true,
-    optimizePackageImports: ["react-icons"],
-  },
-
-  modularizeImports: {
-    "react-icons": {
-      transform: "react-icons/{{member}}",
-    },
   },
 };
 

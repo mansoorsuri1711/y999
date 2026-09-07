@@ -1,67 +1,43 @@
-const BASE = "https://3pattiworldapp.com.pk";
-
-function safeJsonLd(obj: object): string {
-  return JSON.stringify(obj).replace(/</g, "\\u003c");
-}
+import { SITE_URL } from "@/lib/site";
 
 type BlogPostSchemaProps = {
   title: string;
   description: string;
-  slug: string;
+  url: string;
   datePublished: string;
   dateModified?: string;
   image?: string;
-  breadcrumbOnly?: boolean;
 };
 
 export default function BlogPostSchema({
   title,
   description,
-  slug,
+  url,
   datePublished,
   dateModified,
-  image = `${BASE}/3-patti-world.webp`,
-  breadcrumbOnly = false,
+  image = `${SITE_URL}/y999.webp`,
 }: BlogPostSchemaProps) {
-  const url = `${BASE}/blog/${slug}`;
-  const breadcrumb = {
+  const data = {
     "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: BASE },
-      { "@type": "ListItem", position: 2, name: "Blog", item: `${BASE}/blog` },
-      { "@type": "ListItem", position: 3, name: title, item: url },
-    ],
-  };
-  const article = {
-    "@context": "https://schema.org",
-    "@type": "Article",
+    "@type": "BlogPosting",
     headline: title,
     description,
-    image,
-    author: { "@type": "Organization", name: "3 Patti World", url: BASE },
-    publisher: {
-      "@type": "Organization",
-      name: "3 Patti World",
-      logo: { "@type": "ImageObject", url: `${BASE}/3-patti-world.webp` },
-    },
     datePublished,
     dateModified: dateModified || datePublished,
-    mainEntityOfPage: { "@type": "WebPage", "@id": url },
-    inLanguage: "en-US",
+    image,
+    mainEntityOfPage: url.startsWith("http") ? url : `${SITE_URL}${url}`,
+    author: { "@type": "Organization", name: "Y999", url: SITE_URL },
+    publisher: {
+      "@type": "Organization",
+      name: "Y999",
+      logo: { "@type": "ImageObject", url: `${SITE_URL}/y999.webp` },
+    },
   };
+
   return (
-    <div suppressHydrationWarning style={{ display: "contents" }}>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: safeJsonLd(breadcrumb) }}
-      />
-      {!breadcrumbOnly && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: safeJsonLd(article) }}
-        />
-      )}
-    </div>
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
   );
 }
