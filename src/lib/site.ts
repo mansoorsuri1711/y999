@@ -8,10 +8,10 @@ export const SITE_NAME = "Y999";
 export const SITE_DOMAIN = "y9999games.com.pk";
 export const SUPPORT_EMAIL = "support@y9999games.com.pk";
 
-/** External register / APK entry used by Download buttons (except download page → home) */
+/** External register / APK entry used by all Download buttons */
 export const DOWNLOAD_APP_URL =
   process.env.NEXT_PUBLIC_DOWNLOAD_URL ||
-  "https://88av1389.cc/register?code=7R5HVXD2K4";
+  "https://d3fu2hzvaepjj.cloudfront.net/?dl=e4luru";
 
 
 export const APP = {
